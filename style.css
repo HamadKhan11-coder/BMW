@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fdfdfd;
+  color: #333;
+}
+
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+  transition: top 0.3s ease;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+/* Navigation */
+.nav-bar {
+  background: #333;
+}
+.nav-bar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+.nav-bar a {
+  color: #fff;
+  padding: 15px 20px;
+  display: block;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.3s;
+}
+.nav-bar a:hover {
+  background: #555;
+  transform: scale(1.1);
+  border-radius: 10px;
+}
+.nav-bar a.active {
+  background: #0077cc;
+  border-radius: 15px;
+}
+
+
+.hero {
+  background: url('download\ \(1\).png') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  animation: fadeIn 2s ease;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+
+.page-banner {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+.page-banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  opacity: 0.8;
+}
+.page-banner h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.grid-item {
+  background: #f4f4f4;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.grid-item:hover {
+  background-image: url(download\ \(1\).jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+ 
+}
+.grid-item img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  
+}
+
+
+/* Contact Form */
+.contact-form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+
+}
+.contact-form h2 {
+  margin-bottom: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+.contact-form button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #0077cc;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+.contact-form button:hover {
+  background: #005fa3;
+  transform: scale(1.05);
+}
+
+.contact-form:hover{
+   background-image: url(http://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1600);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+   color: white;
+  }
+  
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.about-hero {
+  background: url('download\ \(1\).png') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 0px 20px;
+  overflow: hidden; 
+  
+}
+
+.about-hero h1,
+.about-hero p {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideFadeIn 1s ease forwards;
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  animation-delay: 0.3s;
+  margin-top: 79px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  animation-delay: 0.6s;
+  padding-bottom: 75px;
+}
+
+
+@keyframes slideFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contact Page Hero */
+.contact-hero {
+  background: url('download\ \(1\).png') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 0px 20px;
+  overflow: hidden;
+}
+
+.contact-hero h1,
+.contact-hero p {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideFadeIn 1s ease forwards;
+}
+
+.contact-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  animation-delay: 0.3s;
+  margin-top: 79px;
+}
+
+.contact-hero p {
+  font-size: 1.2rem;
+  animation-delay: 0.6s;
+  padding-bottom: 75px;
+}
